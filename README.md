@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Context7 2026 logo" width="96"></p>
 <h1 align="center">Context7 2026</h1>
 <p align="center">Up-to-date, version-specific library docs for AI coding agents: a hosted MCP server and a ctx7 CLI that feed current code examples straight into Claude Code, Codex, Cursor and 30+ other clients</p>
+<p align="center"><b>Context7 2026 4.9.22 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -162,6 +163,14 @@ The repository holds the MCP server source under MIT. The project's own disclaim
 Both are captures taken for this guide on 1 January 2027: the upstash/context7 repository front page on GitHub showing 67.2k stars, and the context7.com homepage with the Up-to-date docs for AI agents headline and the library search.
 
 </details>
+
+<details>
+<summary>Where can I download Context7 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Context7 2026 4.9.22 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: context7 2026 free download, context7 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
